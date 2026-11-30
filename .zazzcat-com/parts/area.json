@@ -10,7 +10,7 @@
       "boundaries": [
         "The convention is about other repositories' documentation. This repository is exempt from its own greps: every mark in it is an example or a definition, not a claim about a system.",
         "The reasoning behind the convention is in a five-part series on icelander.net, not here.",
-        "Meta/Agents/Skills and Meta/Agents/Knowledge are copies from the human-assisted-software-development repository, changed there and copied here."
+        "Meta/Agents/Skills, Meta/Agents/Knowledge and Meta/Agents/Zspace are copies from the human-assisted-software-development repository, changed there and copied here; Meta/ has no zspace documents of its own."
       ],
       "evidenceStatus": "source-verified",
       "sources": [
@@ -28,7 +28,7 @@
         },
         {
           "path": "AGENTS.md",
-          "symbol": "Architecture diagrams and knowledge files"
+          "symbol": "The zspace: this repository's description of itself"
         }
       ],
       "links": [
@@ -39,14 +39,13 @@
         {
           "path": "AGENTS.md",
           "label": "Agent instructions"
-        },
+        }
+      ],
+      "relationships": [
         {
-          "path": ".#component",
-          "label": "The repository's parts"
-        },
-        {
-          "path": "templates#area",
-          "label": "Templates"
+          "relation": "relates-to",
+          "ref": ".#component",
+          "description": "The repository's parts and what they point at outside it."
         }
       ]
     }

@@ -7,7 +7,7 @@
       "title": "Superseded by human-assisted software development",
       "summary": "Knowledge-driven development is no longer developed: human-assisted software development replaced it, and this repository stays as it was written.",
       "status": "accepted",
-      "context": "Knowledge-driven development keeps what a system should be in Markdown documents, each statement carrying a mark. Human-assisted software development keeps what a system knows about itself as structured metadata in .dev folders next to the code, maintained by agents and drawn by tools.",
+      "context": "Knowledge-driven development keeps what a system should be in Markdown documents, each statement carrying a mark. Its replacement, human-assisted software development, as the README's notice described it when the decision was taken, keeps what a system knows about itself as structured metadata in .dev folders next to the code, maintained by agents and drawn by tools.",
       "decision": "Mark it superseded and leave it as written. Repositories that adopted it can keep following it.",
       "decidedBy": "Owner",
       "decidedOn": "2026-11-10",
@@ -33,6 +33,56 @@
         {
           "ref": ".#references/hasd",
           "relation": "relates-to"
+        }
+      ]
+    },
+    {
+      "id": "fix-recorded-defects",
+      "title": "Fix the defects recorded in the documents, or leave them as written?",
+      "summary": "Three defects in the documents are recorded in the backlog. The repository stays as it was written, so only the owner can say whether they are fixed, or closed as part of the superseded record.",
+      "status": "open",
+      "context": "The README says this repository stays as it was written, and the agent instructions say not to change what the documents say unless the owner asks. The backlog holds three low-priority defects found by review: graduation and the graduation check disagree, 05 § 1 counts four agent-instruction lines where the template has six, and the README's notice describes human-assisted software development as .dev folders.",
+      "options": [
+        {
+          "title": "Fix the wording",
+          "consequences": "The documents change after being marked superseded; adopters who link here see the corrected text. The backlog records are deleted once fixed."
+        },
+        {
+          "title": "Leave them as written",
+          "consequences": "The documents stay a faithful record of the convention as it was. The backlog records are deleted, or kept as known defects in a frozen text."
+        },
+        {
+          "title": "Fix only the README's notice",
+          "consequences": "The pointer to the replacement stays current; the convention's own text is untouched."
+        }
+      ],
+      "waitingOn": "Owner",
+      "blocks": [
+        {
+          "ref": ".#backlog/graduated-document-status"
+        },
+        {
+          "ref": ".#backlog/agent-instructions-count"
+        },
+        {
+          "ref": ".#backlog/readme-notice-dev-folders"
+        }
+      ],
+      "origin": {
+        "kind": "review",
+        "by": "Coding agent",
+        "date": "2026-11-30",
+        "description": "Raised while reviewing the zspace against the repository."
+      },
+      "evidenceStatus": "source-verified",
+      "sources": [
+        {
+          "path": "README.md",
+          "symbol": "Knowledge-driven development"
+        },
+        {
+          "path": "AGENTS.md",
+          "symbol": "Agent instructions"
         }
       ]
     }
