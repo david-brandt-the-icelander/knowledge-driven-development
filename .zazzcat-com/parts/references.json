@@ -19,9 +19,9 @@
     {
       "id": "hasd",
       "title": "Human-assisted software development",
-      "summary": "The method that replaced knowledge-driven development, and the source of the skills and knowledge catalogue in Meta/Agents/.",
+      "summary": "The method that replaced knowledge-driven development, and the source of the skills, knowledge rules and checker in Meta/Agents/.",
       "url": "https://github.com/david-brandt-the-icelander/human-assisted-software-development",
-      "relevance": "The README's notice points readers there. Meta/Agents/Skills and Meta/Agents/Knowledge are copies of its Agents/Skills and Agents/Knowledge, changed there and copied here.",
+      "relevance": "The README's notice points readers there. Meta/Agents/Skills, Meta/Agents/Knowledge and Meta/Agents/Zspace are copies of its Agents/Skills, Agents/Knowledge and Agents/Zspace, changed there and copied here.",
       "evidenceStatus": "source-verified",
       "sources": [
         {
@@ -30,7 +30,7 @@
         },
         {
           "path": "AGENTS.md",
-          "symbol": "Architecture diagrams and knowledge files"
+          "symbol": "The zspace: this repository's description of itself"
         }
       ]
     }

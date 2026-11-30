@@ -62,13 +62,17 @@
         "The documents"
       ],
       "notToBeConfusedWith": [
-        "Knowledge file: in human-assisted software development, a structured .dev/<kind>.json file next to the code, such as the files this repository's zspace was converted from"
+        "A knowledge document of a zspace: in human-assisted software development, a structured JSON document of one kind (decisions, backlog, glossary and the rest) about one area, such as the documents of this repository's zspace under .zazzcat-com/parts/. It carries no marks."
       ],
       "evidenceStatus": "source-verified",
       "sources": [
         {
           "path": "01-methodology.md",
           "symbol": "The claim"
+        },
+        {
+          "path": "03-workflow.md",
+          "symbol": "Review"
         },
         {
           "path": "04-document-taxonomy.md",

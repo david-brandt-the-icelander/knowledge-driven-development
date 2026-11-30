@@ -17,7 +17,15 @@
     },
     {
       "path": "AGENTS.md",
-      "symbol": "Architecture diagrams and knowledge files"
+      "symbol": "The zspace: this repository's description of itself"
+    },
+    {
+      "path": "Meta/Agents/Zspace/README.md",
+      "symbol": "Zspace"
+    },
+    {
+      "path": "Meta/Agents/Knowledge/README.md",
+      "symbol": "Knowledge"
     }
   ],
   "components": [
@@ -35,8 +43,8 @@
     },
     {
       "id": "meta",
-      "name": "Skills and knowledge catalogue (Meta/Agents)",
-      "responsibility": "How the zspace is written, and the checker that validates it; copied from human-assisted-software-development.",
+      "name": "Skills, knowledge rules and checker (Meta/Agents)",
+      "responsibility": "How the zspace is written (the describe-* and populate-dev skills, and the rules for knowledge documents) and the checker with its schemas that validates it; copied unchanged from human-assisted-software-development.",
       "area": "Meta/Agents"
     },
     {
@@ -48,7 +56,7 @@
     {
       "id": "hasd",
       "name": "Human-assisted software development",
-      "responsibility": "The method that superseded the convention, and the repository the skills and catalogue are copied from.",
+      "responsibility": "The method that superseded the convention, and the repository the skills, knowledge rules and checker are copied from.",
       "external": true
     }
   ],
@@ -87,7 +95,7 @@
       "from": "meta",
       "to": "hasd",
       "kind": "depends-on",
-      "description": "Copied unchanged from its Agents/Skills and Agents/Knowledge."
+      "description": "Copied unchanged from its Agents/Skills, Agents/Knowledge and Agents/Zspace."
     }
   ]
 }

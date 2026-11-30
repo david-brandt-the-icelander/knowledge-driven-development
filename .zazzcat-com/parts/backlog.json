@@ -60,6 +60,34 @@
           "symbol": "Knowledge-driven development"
         }
       ]
+    },
+    {
+      "id": "readme-notice-dev-folders",
+      "title": "The README's notice describes human-assisted software development as .dev folders",
+      "summary": "The superseded notice says human-assisted software development keeps a system's metadata in .dev folders; it now keeps it in a zspace under .zazzcat-com/, as this repository's own does.",
+      "type": "defect",
+      "status": "proposed",
+      "priority": "low",
+      "expected": "The notice describes the method it points readers at as that method now is, or says when it was written.",
+      "observed": "The README's notice says what a system knows about itself \"is kept as structured metadata in `.dev` folders next to the code\". The skills copied from human-assisted-software-development into Meta/Agents/Skills write a zspace, `.zazzcat-com/zspace.json` with documents under `.zazzcat-com/parts/`, and this repository's own .dev files were converted to one on 2026-11-30.",
+      "details": "The notice was true when it was written (commit 2d4adee). The repository is superseded and stays as it was written, so whether to change the README is the owner's call: see [the open decision](.#decisions/fix-recorded-defects).",
+      "origin": {
+        "kind": "review",
+        "by": "Coding agent",
+        "date": "2026-11-30",
+        "description": "Found while reviewing the zspace against the repository after the conversion from .dev files."
+      },
+      "evidenceStatus": "source-verified",
+      "sources": [
+        {
+          "path": "README.md",
+          "symbol": "Knowledge-driven development"
+        },
+        {
+          "path": "Meta/Agents/Skills/README.md",
+          "symbol": "Agent skills"
+        }
+      ]
     }
   ]
 }
